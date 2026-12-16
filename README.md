@@ -4,6 +4,10 @@
 
 **Matrícula:** 01861379
 
+## Aplicação publicada
+
+- https://dashboardrickandmorty.vercel.app
+
 ## Descrição e objetivo
 
 O objetivo desta aplicação é consultar personagens e episódios da série Rick and Morty usando dados reais da Rick and Morty API.
